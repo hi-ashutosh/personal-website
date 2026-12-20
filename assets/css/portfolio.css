@@ -691,6 +691,7 @@ img {
 }
 
 .research-index-row,
+.resource-group,
 .cv-section {
   display: grid;
   grid-template-columns: minmax(10rem, 0.67fr) minmax(0, 2fr);
@@ -699,7 +700,41 @@ img {
   border-top: 1px solid var(--line);
 }
 
+.resource-groups {
+  max-width: 60rem;
+}
+
+.resource-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.resource-list li + li {
+  margin-top: 1rem;
+}
+
+.resource-name {
+  font-weight: 620;
+  text-decoration: none;
+}
+
+.resource-list a:hover {
+  text-decoration: underline;
+}
+
+.resource-list a span {
+  margin-inline-start: 0.15em;
+  font-size: 0.8em;
+}
+
+.resource-list p {
+  margin-top: 0.15rem;
+  font-size: 0.93rem;
+}
+
 .index-meta,
+.resource-group > h2,
 .cv-section > h2 {
   padding-top: 0.3rem;
 }
@@ -791,6 +826,7 @@ img {
 }
 
 .project-prose h2,
+.resource-group h2,
 .cv-section h2,
 .publication-list h2 {
   font-size: 1.8rem;

@@ -1,0 +1,37 @@
+# Each entry needs a title and description. Omit url to show the name as plain text.
+# Add links under the relevant group, or add a new group with its own links.
+- title: Reading and writing
+  links:
+    - title: arXiv
+      url: https://arxiv.org/
+      description: Find and follow preprints in machine learning, mathematics, and related fields.
+    - title: Zotero
+      url: https://www.zotero.org/
+      description: Collect papers, organize PDFs, and manage references for manuscripts.
+    - title: Overleaf’s LaTeX guides
+      url: https://www.overleaf.com/learn
+      description: Examples for writing equations, formatting tables, and managing bibliographies in LaTeX.
+
+- title: Machine learning
+  links:
+    - title: Introduction to Multi-Armed Bandits
+      url: https://arxiv.org/abs/1904.07272
+      description: Aleksandrs Slivkins’s textbook, from stochastic bandits to contextual and adversarial settings.
+    - title: PyTorch documentation
+      url: https://docs.pytorch.org/docs/stable/index.html
+      description: Tutorials and API references for building and training models.
+    - title: Hugging Face Hub
+      url: https://huggingface.co/docs/hub/index
+      description: Find and share models, datasets, and demos.
+
+- title: Sharing research
+  links:
+    - title: The Turing Way
+      url: https://book.the-turing-way.org/
+      description: An open handbook on reproducible research, collaboration, and documentation.
+    - title: GitHub Pages
+      url: https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+      description: Documentation for hosting a static website from a GitHub repository.
+    - title: al-folio
+      url: https://github.com/alshedivat/al-folio
+      description: The Jekyll starter this academic portfolio is built on.
