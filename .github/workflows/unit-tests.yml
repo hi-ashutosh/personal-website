@@ -14,6 +14,8 @@ on:
       - "_pages/**"
       - "_posts/**"
       - "_projects/**"
+      - "_portfolio/**"
+      - "_bibliography/**"
       - "assets/**"
       - "test/**"
       - "package.json"
@@ -32,6 +34,8 @@ on:
       - "_pages/**"
       - "_posts/**"
       - "_projects/**"
+      - "_portfolio/**"
+      - "_bibliography/**"
       - "assets/**"
       - "test/**"
       - "package.json"
@@ -39,7 +43,28 @@ on:
       - ".github/workflows/unit-tests.yml"
 
 jobs:
+  portfolio-build:
+    if: github.repository != 'alshedivat/al-folio'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: "3.3.5"
+          bundler-cache: true
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+      - run: npm ci
+      - run: npm run lint:style-contract
+      - name: Build the portfolio
+        env:
+          JEKYLL_ENV: production
+        run: bundle exec jekyll build --trace
+
   comments-integration-tests:
+    if: github.repository == 'alshedivat/al-folio'
     runs-on: ubuntu-latest
     steps:
       - name: Checkout 🛎️

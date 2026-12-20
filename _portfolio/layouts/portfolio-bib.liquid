@@ -1,0 +1,63 @@
+---
+---
+<article class="publication-entry" id="{{ entry.key }}">
+  <p class="eyebrow">{{ entry.abbr }}</p>
+  <h3>
+    {% assign paper_link = entry.html | default: entry.url %}
+    {% if paper_link %}
+      <a href="{{ paper_link }}">{{ entry.title }}</a>
+    {% else %}
+      {{ entry.title }}
+    {% endif %}
+  </h3>
+  <p class="publication-authors">
+    {%- for author in entry.author_array -%}
+      {%- unless forloop.first %}, {% endunless -%}
+      {%- if author.last == site.last_name and author.first == site.first_name -%}
+        <strong>
+          {{- author.first }}
+          {{ author.last -}}
+        </strong>
+      {%- else -%}
+        {{ author.first }}
+        {{ author.last -}}
+      {%- endif -%}
+    {%- endfor -%}
+  </p>
+  <ul class="publication-links">
+    {% if entry.doi %}
+      <li>
+        <a href="https://doi.org/{{ entry.doi }}"
+          >DOI <span aria-hidden="true">↗</span><span class="visually-hidden"> for {{ entry.title }}</span></a
+        >
+      </li>
+    {% endif %}
+    {% if entry.arxiv %}
+      <li>
+        <a href="https://arxiv.org/abs/{{ entry.arxiv }}"
+          >arXiv <span aria-hidden="true">↗</span><span class="visually-hidden"> for {{ entry.title }}</span></a
+        >
+      </li>
+    {% elsif paper_link and entry.doi == null %}
+      <li>
+        <a href="{{ paper_link }}">Thesis <span aria-hidden="true">↗</span></a>
+      </li>
+    {% endif %}
+    {% assign related_project = site.projects | where: 'bib_key', entry.key | first %}
+    {% if related_project %}
+      <li>
+        <a href="{{ related_project.url | relative_url }}"
+          >Project <span aria-hidden="true">→</span><span class="visually-hidden"> for {{ entry.title }}</span></a
+        >
+      </li>
+    {% endif %}
+  </ul>
+  {% if entry.abstract %}
+    <details class="publication-abstract">
+      <summary>
+        Summary<span class="visually-hidden"> of {{ entry.title }}</span>
+      </summary>
+      <p>{{ entry.abstract }}</p>
+    </details>
+  {% endif %}
+</article>

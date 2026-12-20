@@ -1,0 +1,39 @@
+---
+layout: portfolio
+---
+<article class="project-detail">
+  <header class="page-heading project-heading">
+    <a class="quiet-link back-link" href="{{ '/research/' | relative_url }}"><span aria-hidden="true">←</span> Research</a>
+    <p class="eyebrow">
+      {{ page.area }}
+      <span aria-hidden="true">/</span> {{ page.venue }}
+    </p>
+    <h1>{{ page.title }}</h1>
+    <p class="page-lede">{{ page.summary }}</p>
+    <div class="action-row">
+      <a class="button-link" href="{{ page.paper_url }}">Read the paper <span aria-hidden="true">↗</span></a>
+      {% if page.publisher_url %}
+        <a class="quiet-link" href="{{ page.publisher_url }}">Proceedings <span aria-hidden="true">↗</span></a>
+      {% endif %}
+      <a class="quiet-link" href="{{ '/publications/' | relative_url }}#{{ page.bib_key }}">Citation <span aria-hidden="true">→</span></a>
+    </div>
+  </header>
+
+  <div class="project-content">
+    <div class="project-prose">
+      {{ content }}
+    </div>
+
+    {% if page.figure %}
+      <figure class="project-figure">
+        <img
+          src="{{ page.figure.path | relative_url }}"
+          alt="{{ page.figure.alt }}"
+          width="{{ page.figure.width }}"
+          height="{{ page.figure.height }}"
+        >
+        <figcaption>{{ page.figure.caption }}</figcaption>
+      </figure>
+    {% endif %}
+  </div>
+</article>

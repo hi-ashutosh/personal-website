@@ -1,34 +1,38 @@
 ---
-layout: about
-title: about
+layout: portfolio
+title: About
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
-
-profile:
-  align: right
-  image: profile_pic.png
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
-
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
-
-announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
-
-latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+nav: true
+nav_order: 1
 ---
 
-Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](https://www.reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
+<section class="home-hero" aria-labelledby="home-name">
+  <div class="hero-copy">
+    <p class="eyebrow hero-affiliation">The Ohio State University</p>
+    <h1 id="home-name">Ashutosh Soni</h1>
+    <p class="hero-role">Fifth-year PhD student in Electrical &amp; Computer Engineering</p>
+    <p class="hero-summary">I study how to make good sequential decisions with limited feedback. My current work uses generative models to guide exploration in action spaces too large to search exhaustively.</p>
+    <p class="hero-advisors">Co-advised by <a href="https://ece.osu.edu/people/shroff.11">Ness B. Shroff</a> and <a href="https://ece.osu.edu/people/eryilmaz.2">Atilla Eryilmaz</a>.</p>
+    <div class="hero-links">
+      {% include profile-links.liquid %}
+    </div>
+  </div>
+  <figure class="hero-portrait">
+    <img src="{{ '/assets/img/ashutosh-soni.jpg' | relative_url }}" alt="Portrait of Ashutosh Soni" width="995" height="1050" fetchpriority="high">
+  </figure>
+</section>
 
-Put your address / P.O. box / other info right below your picture. You can also disable any of these elements by editing `profile` property of the YAML header of your `_pages/about.md`. Edit `_bibliography/papers.bib` and Jekyll will render your [publications page](/al-folio/publications/) automatically.
-
-Link to your social media connections, too. This theme is set up to use [Font Awesome icons](https://fontawesome.com/) and [Academicons](https://jpswalsh.github.io/academicons/), like the ones below. Add your Facebook, Twitter, LinkedIn, Google Scholar, or just disable all of them.
+<section class="home-research" aria-labelledby="selected-research">
+  <div class="section-heading">
+    <h2 id="selected-research">Selected research</h2>
+    <a class="text-link" href="{{ '/research/' | relative_url }}">All research <span aria-hidden="true">→</span></a>
+  </div>
+  {% assign projects = site.projects | sort: 'portfolio_order' %}
+  {% assign featured = projects | where: 'portfolio_order', 1 | first %}
+  {% include featured-research.liquid project=featured %}
+  <div class="research-grid">
+    {% for project in projects offset: 1 %}
+      {% include research-card.liquid project=project %}
+    {% endfor %}
+  </div>
+</section>

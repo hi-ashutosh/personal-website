@@ -1,0 +1,9 @@
+{% assign project = include.project %}
+<article class="research-card">
+  <p class="eyebrow">{{ project.area }}</p>
+  <h3>
+    <a href="{{ project.url | relative_url }}">{{ project.title }}</a>
+  </h3>
+  <p>{{ project.summary }}</p>
+  <p class="card-meta">{{ project.venue }}</p>
+</article>

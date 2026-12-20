@@ -1,0 +1,13 @@
+{% assign socials = site.data.socials %}
+<ul class="profile-links">
+  <li><a href="mailto:{{ socials.email }}">Email</a></li>
+  <li>
+    <a href="https://scholar.google.com/citations?user={{ socials.scholar_userid }}">Google Scholar <span aria-hidden="true">↗</span></a>
+  </li>
+  <li>
+    <a href="https://github.com/{{ socials.github_username }}">GitHub <span aria-hidden="true">↗</span></a>
+  </li>
+  <li>
+    <a href="https://www.linkedin.com/in/{{ socials.linkedin_username }}/">LinkedIn <span aria-hidden="true">↗</span></a>
+  </li>
+</ul>

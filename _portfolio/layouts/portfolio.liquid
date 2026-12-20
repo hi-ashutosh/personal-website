@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+  <head>
+    {% include metadata.liquid %}
+    {% if page.redirect_path %}
+      <meta http-equiv="refresh" content="0; url={{ page.redirect_path | relative_url }}">
+    {% endif %}
+    <link rel="icon" type="image/png" href="{{ '/assets/img/portfolio-icon.png' | relative_url }}">
+    <link rel="canonical" href="{{ page.redirect_path | default: page.url | replace: 'index.html', '' | absolute_url }}">
+    <link rel="stylesheet" href="{{ '/assets/css/portfolio.css' | relative_url }}">
+    <meta name="theme-color" content="#fcfaf6">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="site-wrap site-header-inner">
+        <a class="site-brand" href="{{ '/' | relative_url }}">
+          <span class="site-monogram" aria-hidden="true">AS</span>
+          {{ site.first_name }}
+          {{ site.last_name }}
+        </a>
+        <nav class="site-nav" aria-label="Primary">
+          {% assign navigation = site.pages | where: 'nav', true | sort: 'nav_order' %}
+          {% for item in navigation %}
+            {% assign section_path = item.url %}
+            <a
+              href="{{ section_path | relative_url }}"
+              {% if page.url == section_path %}
+                aria-current="page"
+              {% elsif section_path == '/research/' and page.collection == 'projects' %}
+                aria-current="location"
+              {% endif %}
+            >
+              {{- item.title -}}
+            </a>
+          {% endfor %}
+        </nav>
+      </div>
+    </header>
+
+    <main class="site-wrap main-content" id="main-content">
+      {{ content }}
+    </main>
+
+    <footer class="site-footer" id="contact">
+      <div class="site-wrap site-footer-inner">
+        <div>
+          <p class="footer-name">
+            {{ site.first_name }}
+            {{ site.last_name }}
+          </p>
+          <p class="footer-affiliation">Electrical &amp; Computer Engineering · The Ohio State University</p>
+        </div>
+        {% include profile-links.liquid %}
+      </div>
+    </footer>
+  </body>
+</html>
