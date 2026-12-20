@@ -1,0 +1,7 @@
+# Use YYYY-MM or YYYY-MM-DD dates. Add talks and other news here.
+- date: "2026-12-17"
+  text: "Our [ARC-GO preprint](https://arxiv.org/abs/2612.28430) on generative sampling for large action spaces is out on arXiv."
+- date: "2026-06"
+  text: "Our [UCB-LP-A paper](https://doi.org/10.23919/WiOpt71098.2026.11568170) on bandits with side observations appeared at WiOpt 2026."
+- date: "2025-01-19"
+  text: "Our [BeST preprint](https://arxiv.org/abs/2501.10933) on source selection for transfer learning is out on arXiv."

@@ -36,3 +36,19 @@ nav_order: 1
     {% endfor %}
   </div>
 </section>
+
+<section class="home-updates" aria-labelledby="recent-updates">
+  <div class="section-heading">
+    <h2 id="recent-updates">Recent updates</h2>
+  </div>
+  {% assign updates = site.data.updates | sort: 'date' | reverse %}
+  <ul class="update-list" role="list">
+    {% for update in updates limit: 3 %}
+      {% assign display_date = update.date | slice: 0, 7 | append: '-01' | date: '%B %Y' %}
+      <li>
+        <time datetime="{{ update.date }}">{{ display_date }}</time>
+        {{ update.text | markdownify }}
+      </li>
+    {% endfor %}
+  </ul>
+</section>
