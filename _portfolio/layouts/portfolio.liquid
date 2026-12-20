@@ -29,6 +29,8 @@
                 aria-current="page"
               {% elsif section_path == '/research/' and page.collection == 'projects' %}
                 aria-current="location"
+              {% elsif section_path == '/blog/' and page.collection == 'articles' %}
+                aria-current="location"
               {% endif %}
             >
               {{- item.title -}}

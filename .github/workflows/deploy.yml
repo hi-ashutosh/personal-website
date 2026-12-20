@@ -7,6 +7,7 @@ on:
       - "_config.yml"
       - "_bibliography/**"
       - "_data/**"
+      - "_articles/**"
       - "_pages/**"
       - "_portfolio/**"
       - "_projects/**"

@@ -606,6 +606,90 @@ img {
   margin-top: 1rem;
 }
 
+.blog-list {
+  max-width: 50rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.blog-entry {
+  padding-block: 1.35rem 1.65rem;
+  border-top: 1px solid var(--line);
+}
+
+.blog-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.6rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.blog-entry h2 {
+  margin: 0.35rem 0 0.45rem;
+  font-size: clamp(1.6rem, 2.5vw, 2.15rem);
+  letter-spacing: -0.035em;
+  line-height: 1.2;
+  text-wrap: wrap;
+}
+
+.blog-entry h2 a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.blog-entry h2 a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.blog-article {
+  max-width: 46rem;
+}
+
+.blog-heading {
+  padding-bottom: 1.7rem;
+}
+
+.blog-heading h1 {
+  margin-top: 0.5rem;
+}
+
+.blog-prose {
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--line);
+  font-size: 1.06rem;
+  line-height: 1.75;
+  overflow-wrap: break-word;
+}
+
+.blog-prose h2 {
+  margin: 1.75rem 0 0.45rem;
+  font-size: 1.8rem;
+  line-height: 1.2;
+  text-wrap: wrap;
+}
+
+.blog-prose p + p {
+  margin-top: 0.9rem;
+}
+
+.blog-prose blockquote {
+  margin-inline: 0;
+  padding-inline-start: 1rem;
+  border-inline-start: 3px solid var(--accent-line);
+  color: var(--muted);
+}
+
+.blog-prose pre {
+  overflow-x: auto;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+  background: var(--surface);
+}
+
 .research-index-row,
 .cv-section {
   display: grid;

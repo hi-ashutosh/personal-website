@@ -1,0 +1,7 @@
+<p class="blog-meta">
+  <time datetime="{{ include.article.date | date: '%Y-%m-%d' }}">{{ include.article.date | date: '%B %-d, %Y' }}</time>
+  {% if include.article.topic %}
+    <span aria-hidden="true">·</span>
+    <span>{{ include.article.topic }}</span>
+  {% endif %}
+</p>
