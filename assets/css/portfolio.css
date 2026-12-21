@@ -271,11 +271,8 @@ img {
 }
 
 .hero-portrait {
-  position: relative;
-  isolation: isolate;
   width: min(100%, 314px);
   margin-top: 0.4rem;
-  margin-right: 10px;
   justify-self: end;
   padding: 8px;
   border: 1px solid var(--line);
@@ -283,18 +280,7 @@ img {
   background: var(--surface);
 }
 
-.hero-portrait::before {
-  position: absolute;
-  z-index: -1;
-  inset: 12px -11px -11px 12px;
-  border: 1px solid var(--accent-line);
-  border-radius: inherit;
-  background: var(--rose);
-  content: "";
-}
-
 .hero-portrait img {
-  position: relative;
   width: 100%;
   border-radius: 3px;
 }
