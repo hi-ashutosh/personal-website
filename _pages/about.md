@@ -13,7 +13,7 @@ nav_order: 1
     <p class="hero-role">Fifth-year PhD student in Electrical &amp; Computer Engineering</p>
     <p class="hero-advisors">Co-advised by <a href="https://ece.osu.edu/people/shroff.11">Ness B. Shroff</a> and <a href="https://ece.osu.edu/people/eryilmaz.2">Atilla Eryilmaz</a>.</p>
     <div class="hero-bio">
-      <p>My research asks how to make better decisions when data are scarce and testing every option is too costly. I study how information from one choice can guide the next.</p>
+      <p>A broad interest in machine learning brought me to research. Reinforcement learning and online learning drew me to how systems learn from their own decisions. My PhD focuses on multi-armed bandits and how to explore when feedback is limited.</p>
       <p><a href="{{ '/research/best/' | relative_url }}">BeST</a> ranks pretrained classifiers for a new task with few labels. <a href="{{ '/research/ucb-lp-a/' | relative_url }}">UCB-LP-A</a> uses network side observations to guide exploration as action availability changes. <a href="{{ '/research/arc-go/' | relative_url }}">ARC-GO</a> uses discrete diffusion and flow matching to focus exploration in large action spaces.</p>
       <p>I’m now studying how to plan queries that improve future proposals and, when rewards are noisy, how to split a limited budget between trying new actions, remeasuring promising ones, and using the best action found so far.</p>
     </div>
@@ -29,6 +29,9 @@ nav_order: 1
 <section class="home-interests" aria-labelledby="research-interests">
   <h2 id="research-interests">Research interests</h2>
   <ul class="interest-list" role="list">
+    <li>Machine learning</li>
+    <li>Reinforcement learning</li>
+    <li>Online learning</li>
     <li>Sequential decision-making</li>
     <li>Multi-armed bandits</li>
     <li>Exploration and regret analysis</li>
