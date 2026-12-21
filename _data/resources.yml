@@ -1,37 +1,68 @@
-# Each entry needs a title and description. Omit url to show the name as plain text.
-# Add links under the relevant group, or add a new group with its own links.
-- title: Reading and writing
-  links:
-    - title: arXiv
-      url: https://arxiv.org/
-      description: Find and follow preprints in machine learning, mathematics, and related fields.
-    - title: Zotero
-      url: https://www.zotero.org/
-      description: Collect papers, organize PDFs, and manage references for manuscripts.
-    - title: Overleaf’s LaTeX guides
-      url: https://www.overleaf.com/learn
-      description: Examples for writing equations, formatting tables, and managing bibliographies in LaTeX.
+# Add an entry to a category, or add a category under either section.
+# Each entry has a title and description. The url field is optional.
+- title: Research & PhD
+  categories:
+    - title: Finding and reading papers
+      links:
+        - title: arXiv
+          url: https://arxiv.org/
+          description: Find and follow preprints in machine learning, mathematics, and related fields.
+        - title: Zotero
+          url: https://www.zotero.org/
+          description: Collect papers, organize PDFs, and manage references for manuscripts.
 
-- title: Machine learning
-  links:
-    - title: Introduction to Multi-Armed Bandits
-      url: https://arxiv.org/abs/1904.07272
-      description: Aleksandrs Slivkins’s textbook, from stochastic bandits to contextual and adversarial settings.
-    - title: PyTorch documentation
-      url: https://docs.pytorch.org/docs/stable/index.html
-      description: Tutorials and API references for building and training models.
-    - title: Hugging Face Hub
-      url: https://huggingface.co/docs/hub/index
-      description: Find and share models, datasets, and demos.
+    - title: Writing and publishing
+      links:
+        - title: Overleaf’s LaTeX guides
+          url: https://www.overleaf.com/learn
+          description: Examples for writing equations, formatting tables, and managing bibliographies in LaTeX.
+        - title: GitHub Pages
+          url: https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
+          description: Publish a project site or academic homepage from a GitHub repository.
+        - title: al-folio
+          url: https://github.com/alshedivat/al-folio
+          description: The Jekyll starter used for this academic portfolio.
 
-- title: Sharing research
-  links:
-    - title: The Turing Way
-      url: https://book.the-turing-way.org/
-      description: An open handbook on reproducible research, collaboration, and documentation.
-    - title: GitHub Pages
-      url: https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
-      description: Documentation for hosting a static website from a GitHub repository.
-    - title: al-folio
-      url: https://github.com/alshedivat/al-folio
-      description: The Jekyll starter this academic portfolio is built on.
+    - title: Machine learning and experiments
+      links:
+        - title: Introduction to Multi-Armed Bandits
+          url: https://arxiv.org/abs/1904.07272
+          description: Aleksandrs Slivkins’s textbook, from stochastic bandits to contextual and adversarial settings.
+        - title: PyTorch documentation
+          url: https://docs.pytorch.org/docs/stable/index.html
+          description: Tutorials and API references for building and training models.
+        - title: Hugging Face Hub
+          url: https://huggingface.co/docs/hub/index
+          description: Find and share models, datasets, and demos.
+        - title: The Turing Way
+          url: https://book.the-turing-way.org/
+          description: An open handbook on reproducible research, collaboration, and documentation.
+
+    - title: PhD life and careers
+      links:
+        - title: Ohio State graduate career resources
+          url: https://buckeyecommons.osu.edu/support-tools/career-resources
+          description: A starting point for career coaching, professional development, and career exploration at Ohio State.
+
+- title: Beyond research
+  categories:
+    - title: Philosophy and ideas
+      links:
+        - title: Stanford Encyclopedia of Philosophy
+          url: https://plato.stanford.edu/
+          description: Articles by specialists for getting oriented on a philosophical question and finding further reading.
+        - title: Meditations
+          url: https://www.gutenberg.org/ebooks/2680
+          description: Marcus Aurelius’s reflections on Stoic practice, available as a free ebook.
+        - title: Philosophy and the Science of Human Nature
+          url: https://oyc.yale.edu/philosophy/phil-181
+          description: Tamar Szabó Gendler’s recorded Yale lectures connecting philosophy and cognitive science.
+
+    - title: Useful tools and websites
+      links:
+        - title: Wayback Machine
+          url: https://web.archive.org/
+          description: Look up earlier versions of web pages that have changed or disappeared.
+        - title: Project Gutenberg
+          url: https://www.gutenberg.org/
+          description: Read or download free ebooks, including many classics.

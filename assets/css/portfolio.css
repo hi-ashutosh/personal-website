@@ -686,8 +686,29 @@ img {
   border-top: 1px solid var(--line);
 }
 
+.resource-jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 1.5rem;
+  margin-top: 1rem;
+}
+
 .resource-groups {
   max-width: 60rem;
+}
+
+.resource-section + .resource-section {
+  margin-top: 2.5rem;
+}
+
+.resource-section > h2 {
+  margin-bottom: 0.8rem;
+  color: var(--accent);
+  font-size: 2.25rem;
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+  scroll-margin-top: 1rem;
+  text-wrap: wrap;
 }
 
 .resource-list {
@@ -720,7 +741,7 @@ img {
 }
 
 .index-meta,
-.resource-group > h2,
+.resource-group > h3,
 .cv-section > h2 {
   padding-top: 0.3rem;
 }
@@ -812,7 +833,7 @@ img {
 }
 
 .project-prose h2,
-.resource-group h2,
+.resource-group h3,
 .cv-section h2,
 .publication-list h2 {
   font-size: 1.8rem;
